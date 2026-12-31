@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>Layan websites</title>
+<meta name="claude:search" content="Layan's portfolio site for designing brand websites in Arabic and English. A clean white page with deep wine text and one red thread that bends when touched. Two live stores, Lune accessories and RAIA abayas, can be browsed in a desktop or phone frame, followed by what a site includes, a checklist and brief form for starting a project, a short bio and contact.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Host Grotesk";src:url(fonts/host.woff2);font-weight:300 800;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url(fonts/plex-ar-400.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url(fonts/plex-ar-500.woff2);font-weight:500;font-display:swap}
+:root{color-scheme:light;--bg:#fff;--ink:#3b0d1c;--soft:#7a5561;--line:#e6dade;--red:#c8102e;--stage:#f4eff0}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Host Grotesk","Plex Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;margin:0;line-height:1.06;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,50px)}h3{font-size:19px;letter-spacing:-.01em;line-height:1.3}
+[lang=ar] :is(h1,h2,h3){letter-spacing:0;line-height:1.3}
+html[lang=en] .ar,html[lang=ar] .en{display:none}
+p{margin:0;max-width:56ch}a{color:inherit}.soft{color:var(--soft)}
+.band{padding-inline:max(4.5vw,18px)}.in{max-width:1280px;margin:auto}
+.link{display:inline-flex;flex-wrap:wrap;align-items:center;min-height:44px;font-weight:500;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:7px}
+.link:hover{color:var(--red)}:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{display:flex;align-items:center;gap:8px 30px;min-height:76px;font-size:16px}.top a,.top button{min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.top a:hover,.top button:hover{color:var(--red)}.top .me{font-size:22px;font-weight:600;letter-spacing:-.02em;margin-inline-end:auto}[lang=ar] .top .me{letter-spacing:0}
+.intro{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:24px 64px;align-items:end;padding-top:clamp(36px,5vw,76px)}
+h1{font-size:clamp(40px,6vw,78px)}.intro p{font-size:18px}.intro .link{margin-top:12px}
+#thread{display:block;width:100%;height:120px;touch-action:pan-y;overflow:visible}
+@media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}.top a.hide{display:none}#thread{height:96px}}
+</style>
+<header class="band"><div class="in">
+<nav class="top" aria-label="Main" id="top"><a class="me" href="#top"><span class="en">Layan</span><span class="ar">ليان</span></a>
+<a class="hide" href="#work"><span class="en">Work</span><span class="ar">الأعمال</span></a><a class="hide" href="#services"><span class="en">Services</span><span class="ar">الخدمات</span></a><a class="hide" href="#start"><span class="en">Start a project</span><span class="ar">ابدأ مشروعك</span></a><a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a>
+<button id="lang" type="button"><span class="en" lang="ar">العربية</span><span class="ar" lang="en">English</span></button></nav>
+<div class="intro"><h1><span class="en">Websites for Saudi brands, in Arabic and English</span><span class="ar">مواقع للبراندات السعودية، بالعربية والإنجليزية</span></h1>
+<div><p><span class="en">I'm Layan, a creative director in Riyadh. I design and build websites that look like the brand they belong to.</span><span class="ar">أنا ليان، مديرة إبداعية من الرياض. أصمم وأبني مواقع تشبه البراند نفسه، وليست قوالب جاهزة.</span></p>
+<a class="link" href="#work"><span class="en">Browse a live site</span><span class="ar">تصفّح موقعًا حيًا</span></a></div></div>
+<svg id="thread" aria-hidden="true"><path fill="none" stroke="#c8102e" stroke-width="1.5"/><circle r="7" fill="#c8102e"/></svg></div></header>
+
+<style>
+#work{padding-bottom:clamp(64px,8vw,120px)}.lead{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:12px 64px;align-items:end;margin-bottom:26px}
+.ctl{display:flex;flex-wrap:wrap;gap:0 26px;border-bottom:1px solid var(--line);margin-bottom:20px}.ctl button{font:inherit;font-size:16px;min-height:46px;padding:0;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:var(--soft);cursor:pointer}
+.ctl button:hover{color:var(--ink)}.ctl button[aria-pressed=true]{color:var(--ink);border-color:var(--red)}.dev{margin-inline-start:auto;display:flex;gap:20px}
+.ctl .proj{font-size:clamp(22px,2.6vw,30px);font-weight:500;letter-spacing:-.02em;min-height:58px}
+.stage{background:var(--stage);padding:clamp(10px,3.6vw,52px);display:grid;justify-items:center}
+.win{width:100%;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 2px #3b0d1c22,0 26px 60px #3b0d1c22;transition:width .3s}
+.bar{height:32px;display:flex;align-items:center;gap:6px;padding:0 13px;border-bottom:1px solid var(--line)}.bar b{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.live{height:min(80vh,820px)}.live[hidden]{display:none}.live iframe{border:0;display:block;width:100%;height:100%}.live>a{display:grid;place-items:center;height:100%;font-weight:500;color:var(--ink)}
+.win.phone{width:min(100%,390px);border-radius:38px;border:8px solid var(--ink)}.win.phone .bar{display:none}.win.phone .live{height:min(78vh,760px)}
+.note{font-size:15px;margin-top:12px;max-width:none}
+.about[hidden]{display:none}.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 48px;margin-top:44px}.facts p{margin-top:6px}
+@media(max-width:760px){.lead,.facts{grid-template-columns:minmax(0,1fr)}.ctl{gap:0 20px}.dev{margin-inline-start:0;width:100%}}
+</style>
+<main>
+<section class="band" id="work"><div class="in">
+<div class="lead"><h2><span class="en">Selected work</span><span class="ar">أعمال مختارة</span></h2><p><span class="en">Two live online stores, both for my own brands. Switch between them and browse each one as a customer would.</span><span class="ar">متجران إلكترونيان يعملان، وكلاهما لعلاماتي الخاصة. بدّل بينهما وتصفّح كل واحد كما يفعل العميل.</span></p></div>
+<div class="ctl"><button type="button" class="proj" data-w="lune">Lune</button><button type="button" class="proj" data-w="raia">RAIA</button>
+<div class="dev"><button type="button" data-d="desk"><span class="en">Desktop</span><span class="ar">كمبيوتر</span></button><button type="button" data-d="phone"><span class="en">Phone</span><span class="ar">جوال</span></button></div></div>
+<div class="stage"><div class="win" id="win"><div class="bar"><b></b><b></b><b></b></div>
+<div class="live" id="w-lune" title="Lune"><iframe id="f" title="Lune store, live demo" src="lune/index.html"></iframe></div>
+<div class="live" id="w-raia" title="RAIA" hidden><iframe title="RAIA store, live demo" src="raia/index.html" loading="lazy"></iframe></div></div></div>
+<p class="note soft"><span class="en">These are working demos, so scroll and click through them. Orders are samples and no payments are taken.</span><span class="ar">هذه نماذج تعمل، فتصفّحها واضغط على صفحاتها. الطلبات أمثلة، ولا توجد مدفوعات حقيقية.</span></p>
+<div class="about" data-a="lune"><div class="facts"><div><h3><span class="en">Accessories, loud on purpose</span><span class="ar">إكسسوارات جريئة عن قصد</span></h3><p class="soft"><span class="en">A store for fringed iPhone cases, with a logo I drew myself set in crystal on the homepage.</span><span class="ar">متجر لكفرات آيفون بالشراشيب، وشعار رسمته بنفسي يظهر مرصّعًا بالكريستال في الرئيسية.</span></p></div>
+<div><h3><span class="en">Two languages</span><span class="ar">لغتان</span></h3><p class="soft"><span class="en">The Arabic version has its own lettering and a true right-to-left layout.</span><span class="ar">للنسخة العربية خطها الخاص وتخطيطها من اليمين إلى اليسار.</span></p></div>
+<div><h3><span class="en">Store and dashboard</span><span class="ar">المتجر ولوحة التحكم</span></h3><p class="soft"><span class="en">Filters by iPhone and colour, product pages, a bag, and a dashboard for orders and stock.</span><span class="ar">فلترة حسب الآيفون واللون، وصفحات منتجات، وسلة، ولوحة للطلبات والمخزون.</span></p></div></div></div>
+<div class="about" data-a="raia" hidden><div class="facts"><div><h3><span class="en">Saudi abayas, quietly</span><span class="ar">عبايات سعودية بهدوء</span></h3><p class="soft"><span class="en">Warm neutrals and the palm-tree logo, for an abaya brand that sells through Salla.</span><span class="ar">ألوان دافئة هادئة وشعار النخلة، لبراند عبايات يبيع عبر سلة.</span></p></div>
+<div><h3><span class="en">Arabic and English</span><span class="ar">العربية والإنجليزية</span></h3><p class="soft"><span class="en">One switch changes the whole store, from the menu to the size guide.</span><span class="ar">زر واحد يغيّر المتجر كله، من القائمة حتى دليل المقاسات.</span></p></div>
+<div><h3><span class="en">A full collection</span><span class="ar">مجموعة كاملة</span></h3><p class="soft"><span class="en">Abayas, jalabiyas and sets with categories, search, wishlist, quick view and a bag.</span><span class="ar">عبايات وجلابيات وأطقم، مع تصنيفات وبحث ومفضلة وعرض سريع وسلة.</span></p></div></div></div>
+</div></section>
+
+<style>
+#services{background:var(--stage);padding-block:clamp(60px,8vw,120px)}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:36px 72px}.two>div>p{margin-top:18px}
+dl{margin:0;border-bottom:1px solid #d9c9ce}dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:4px 28px;padding:20px 0;border-top:1px solid #d9c9ce}dt{font-weight:500;font-size:19px;line-height:1.4}dd{margin:0;color:var(--soft)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){dl div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="services"><div class="in two"><div><h2><span class="en">A one-page site that leads to your store</span><span class="ar">موقع من صفحة واحدة يوصل إلى متجرك</span></h2>
+<p class="soft"><span class="en">It introduces your brand, then sends people to where you already sell. Your store, orders and payments stay as they are.</span><span class="ar">يعرّف ببراندك، ثم يوجّه الزوار إلى المكان الذي تبيع فيه حاليًا. متجرك وطلباتك ومدفوعاتك تبقى كما هي.</span></p></div>
+<dl><div><dt><span class="en">Custom design</span><span class="ar">تصميم خاص</span></dt><dd><span class="en">Built around your logo, colours and photography.</span><span class="ar">مبني على شعارك وألوانك وصورك.</span></dd></div>
+<div><dt><span class="en">Arabic and English</span><span class="ar">العربية والإنجليزية</span></dt><dd><span class="en">Each language written and laid out properly.</span><span class="ar">كل لغة مكتوبة ومنسّقة بشكلها الصحيح.</span></dd></div>
+<div><dt><span class="en">Store links</span><span class="ar">ربط المتجر</span></dt><dd><span class="en">Salla, WhatsApp, Instagram, or wherever you take orders.</span><span class="ar">سلة أو واتساب أو انستقرام، أو أي مكان تستقبل فيه طلباتك.</span></dd></div>
+<div><dt><span class="en">Mobile first</span><span class="ar">الجوال أولًا</span></dt><dd><span class="en">Designed for phones, then adapted to larger screens.</span><span class="ar">مصمم للجوال، ثم مهيأ للشاشات الأكبر.</span></dd></div>
+<div><dt><span class="en">Two rounds of edits</span><span class="ar">جولتا تعديل</span></dt><dd><span class="en">You review the design and I refine it, twice.</span><span class="ar">تراجع التصميم وأعدّله، مرتين.</span></dd></div></dl></div></section>
+<style>
+#start{padding-block:clamp(60px,8vw,120px)}#start .head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px 72px;align-items:end;margin-bottom:40px}
+#start .go{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px 72px;align-items:start}
+#start ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 36px}#start li{border-top:2px solid var(--red);padding-top:12px}#start li p{margin-top:4px}
+form{background:var(--stage);padding:clamp(20px,3vw,36px)}.f{margin-bottom:18px}label{display:block;font-weight:500;margin-bottom:6px}label em{font-style:normal;font-weight:400;color:var(--soft)}
+input,textarea{width:100%;font:inherit;color:inherit;background:#fff;border:1px solid #b99ba4;border-radius:4px;padding:10px 12px;min-height:48px;resize:vertical}html[lang=ar] input[dir]{text-align:right}input[aria-invalid=true]{border:2px solid var(--red)}
+.send{font:inherit;font-weight:500;min-height:50px;padding:0 26px;border:0;border-radius:4px;background:var(--ink);color:#fff;cursor:pointer}.send:hover{background:var(--red)}
+#b-msg{margin-top:14px;font-weight:500}#b-out{margin-top:12px}.hint{font-size:15px;margin-top:6px}
+@media(max-width:860px){#start .head,#start .go{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){#start ul{grid-template-columns:minmax(0,1fr);gap:20px}}
+</style>
+<section class="band" id="start"><div class="in"><div class="head"><h2><span class="en">Start with one folder</span><span class="ar">نبدأ بمجلد واحد</span></h2>
+<p><span class="en">Before I design anything, I need your brand files together in one Google Drive folder. Work starts once the folder is complete.</span><span class="ar">قبل أن أبدأ التصميم، أحتاج ملفات البراند كلها في مجلد واحد على Google Drive. يبدأ العمل بعد اكتمال المجلد.</span></p></div>
+<div class="go"><ul><li><h3><span class="en">Logo</span><span class="ar">الشعار</span></h3><p class="soft"><span class="en">The original file if you have it (SVG, AI or PDF), or a large PNG with no background.</span><span class="ar">الملف الأصلي إن وجد (SVG أو AI أو PDF)، أو PNG كبير بخلفية شفافة.</span></p></li><li><h3><span class="en">Photos and videos</span><span class="ar">الصور والفيديو</span></h3><p class="soft"><span class="en">Product and brand shots in full quality, not screenshots from Instagram.</span><span class="ar">صور المنتجات والبراند بجودتها الكاملة، وليست لقطات شاشة من انستقرام.</span></p></li><li><h3><span class="en">Colours and fonts</span><span class="ar">الألوان والخطوط</span></h3><p class="soft"><span class="en">Your brand guide, or a few posts that show your style.</span><span class="ar">دليل الهوية، أو منشورات توضّح أسلوبك.</span></p></li><li><h3><span class="en">Text</span><span class="ar">النصوص</span></h3><p class="soft"><span class="en">Your story in a few lines, your main products and their prices.</span><span class="ar">قصة البراند في سطور، وأهم المنتجات وأسعارها.</span></p></li><li><h3><span class="en">Links</span><span class="ar">الروابط</span></h3><p class="soft"><span class="en">Store, WhatsApp, Instagram and anything else the site should open.</span><span class="ar">المتجر وواتساب وانستقرام وأي رابط تريده في الموقع.</span></p></li><li><h3><span class="en">Inspiration</span><span class="ar">مواقع تعجبك</span></h3><p class="soft"><span class="en">Two or three sites you like, and what you like about each.</span><span class="ar">موقعان أو ثلاثة، وما الذي أعجبك في كل واحد.</span></p></li></ul>
+<form id="brief" novalidate><div class="f"><label for="b-name"><span class="en">Brand name</span><span class="ar">اسم البراند</span></label><input id="b-name" type="text" autocomplete="off"></div><div class="f"><label for="b-link"><span class="en">Instagram or store link</span><span class="ar">حساب انستقرام أو رابط المتجر</span></label><input id="b-link" type="text" dir=ltr inputmode=url autocomplete="off"></div>
+<div class="f"><label for="b-drive"><span class="en">Google Drive folder link</span><span class="ar">رابط مجلد Google Drive</span></label><input id="b-drive" type="text" dir="ltr" inputmode="url" autocomplete="off"><p class="hint soft"><span class="en">Set sharing to “Anyone with the link can view”. Please leave out passwords and bank details.</span><span class="ar">اجعل المشاركة «أي شخص لديه الرابط يمكنه العرض». لا تضع كلمات مرور أو بيانات بنكية.</span></p></div>
+<div class="f"><label for="b-feel"><span class="en">What impression should the site make?</span><span class="ar">ما الانطباع الذي تريد أن يتركه الموقع؟</span> <em><span class="en">optional</span><span class="ar">اختياري</span></em></label><textarea id="b-feel" rows="3"></textarea></div>
+<button class="send" type="submit"><span class="en">Copy my brief</span><span class="ar">انسخ الطلب</span></button>
+<p id="b-msg" role="status"></p><textarea id="b-out" rows="7" readonly hidden aria-label="Brief"></textarea>
+<a class="link" id="b-go" hidden href="https://www.instagram.com/cd.layan" target="_blank" rel="noopener"><span class="en">Open Instagram and paste it</span><span class="ar">افتح انستقرام والصقه في رسالة</span></a></form></div></div></section>
+</main>
+
+<style>
+#contact{background:var(--ink);color:#fff;padding-block:clamp(64px,9vw,136px) 26px}#contact .two{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:end}
+#contact .soft{color:#dcc6cd}#contact .link{font-size:clamp(19px,2.2vw,26px);margin-top:26px}#contact .link:hover{color:#ffc9d2}#contact :focus-visible{outline-color:#fff}
+footer{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;align-items:center;border-top:1px solid #ffffff2e;margin-top:clamp(56px,8vw,110px);padding-top:16px;font-size:15px;color:#dcc6cd}footer a{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:860px){#contact .two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact"><div class="in"><div class="two">
+<div><h2><span class="en">Tell me about your brand</span><span class="ar">حدّثني عن براندك</span></h2><p class="soft"><span class="en">Send your Instagram or store link, and the impression you'd like your site to make.</span><span class="ar">أرسل حسابك أو رابط متجرك، والانطباع الذي تريد أن يتركه موقعك.</span></p>
+<a class="link" href="https://www.instagram.com/cd.layan" target="_blank" rel="noopener"><span><span class="en">Message me on Instagram</span><span class="ar">راسلني على انستقرام</span> <bdi>@cd.layan</bdi></span></a></div>
+<div><h3><span class="en">About</span><span class="ar">نبذة</span></h3><p class="soft" style="margin-top:8px"><span class="en">I studied computer science at King Saud University and run my own brand, so I look at a website as both a designer and an owner.</span><span class="ar">درست علوم الحاسب في جامعة الملك سعود وأدير علامتي الخاصة، فأنظر إلى الموقع بعين المصممة وصاحبة المشروع.</span></p></div></div>
+<footer><span><span class="en">Layan, creative director, Riyadh</span><span class="ar">ليان، مديرة إبداعية، الرياض</span></span><a href="#top"><span class="en">Back to top</span><span class="ar">إلى الأعلى</span></a></footer></div></section>
+
+<script>{
+const $=i=>document.getElementById(i),root=document.documentElement,still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+// live work: both stores are shown live; one is visible at a time
+const win=$("win");let dev=innerWidth<760?"phone":"desk",work="lune";
+const mark=()=>{document.querySelectorAll("[data-w]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.w===work));document.querySelectorAll("[data-d]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.d===dev))};
+const pick=w=>{work=w;for(const k of["lune","raia"]){$("w-"+k).hidden=k!==w;document.querySelector(`[data-a=${k}]`).hidden=k!==w}mark()};
+const device=d=>{dev=d;win.classList.toggle("phone",d==="phone");mark()};
+document.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>pick(b.dataset.w));
+document.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>device(b.dataset.d));
+device(dev);pick(work);
+// the thread: bends toward the pointer, then springs back
+const th=$("thread"),path=th.querySelector("path"),dot=th.querySelector("circle");
+let W=0,H=0,c=0,goal=0,A=0,v=0,pull=null,raf=0;
+const draw=()=>{if(!W)return;let d="";for(let i=0;i<=80;i++){const x=W*i/80,s=x<c?x/c:(W-x)/(W-c);d+=(i?"L":"M")+x.toFixed(1)+" "+(H/2+A*Math.sin(Math.PI/2*Math.max(0,s))).toFixed(2)}path.setAttribute("d",d);dot.setAttribute("cx",c);dot.setAttribute("cy",H/2+A)};
+const tick=()=>{raf=0;c+=(goal-c)*.14;if(pull===null){v=(v-A*.16)*.93;A+=v}else{const n=A+(pull-A)*.35;v=n-A;A=n}draw();if(pull!==null||Math.abs(A)+Math.abs(v)>.05||Math.abs(goal-c)>.3)go()};
+const go=()=>{if(!raf)raf=requestAnimationFrame(tick)};
+const size=()=>{const r=th.getBoundingClientRect();W=r.width;H=r.height;c=goal=W*(root.dir==="rtl"?.34:.66);draw()};
+const seeThread=new ResizeObserver(size);seeThread.observe(th);
+if(!still){const move=e=>{const r=th.getBoundingClientRect(),y=e.clientY-r.top-H/2;goal=Math.max(24,Math.min(W-24,e.clientX-r.left));pull=Math.max(-H*.42,Math.min(H*.42,y));go()},off=()=>{pull=null;go()};
+th.addEventListener("pointermove",move);th.addEventListener("pointerdown",move);for(const k of["pointerleave","pointerup","pointercancel"])th.addEventListener(k,off);setTimeout(()=>{v=7;go()},500)}
+// project brief: checks the essentials, then copies a ready message
+const val=i=>$(i).value.trim(),web=x=>/^\S+\.\S{2,}$/.test(x);
+$("brief").addEventListener("submit",async e=>{e.preventDefault();const ar=root.lang==="ar",bad=[["b-name",!!val("b-name")],["b-link",/^@?[\w.]{2,}$/.test(val("b-link"))||web(val("b-link"))],["b-drive",web(val("b-drive"))]].filter(([i,ok])=>{$(i).setAttribute("aria-invalid",!ok);return!ok});
+const m=$("b-msg"),o=$("b-out");if(bad.length){o.hidden=$("b-go").hidden=true;m.textContent=ar?"أكمل الحقول المحددة. رابط المجلد أساسي لبدء العمل.":"Please complete the marked fields. The folder link is required to start.";$(bad[0][0]).focus();return}
+const feel=val("b-feel");o.value=(ar?["مرحبًا ليان، أرغب في موقع للبراند.","البراند: "+val("b-name"),"الرابط: "+val("b-link"),"مجلد الملفات: "+val("b-drive"),feel&&"الانطباع: "+feel]:["Hi Layan, I'd like a website for my brand.","Brand: "+val("b-name"),"Link: "+val("b-link"),"Files folder: "+val("b-drive"),feel&&"Impression: "+feel]).filter(Boolean).join("\n");
+o.hidden=$("b-go").hidden=false;try{await navigator.clipboard.writeText(o.value);m.textContent=ar?"تم النسخ. بقي أن ترسله لي.":"Copied. It isn't sent yet, so paste it to me in a message."}catch{o.focus();o.select();m.textContent=ar?"حدّد النص وانسخه، ثم أرسله لي.":"Select and copy this text, then send it to me."}});
+// language
+const speak=(l,save)=>{root.lang=l;root.dir=l==="ar"?"rtl":"ltr";if(save){try{localStorage.setItem("layan-lang",l)}catch{}}size()};
+$("lang").onclick=()=>speak(root.lang==="ar"?"en":"ar",1);
+try{if(localStorage.getItem("layan-lang")==="ar")speak("ar")}catch{}
+}</script><script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(!e.readOnly)was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script></body></html>
